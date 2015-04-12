@@ -10,7 +10,7 @@ Functions:
 
 ***
 
-2. #Level 2 Event oriented
+ #Level 2 Event oriented
 Additional functions:
 * Creating a game-event
 * Managing a game-event
@@ -20,7 +20,7 @@ Additional functions:
 
 ***
 
-3. #Level 3 Communication oriented
+ #Level 3 Communication oriented
 * Establishing private communication facilities (person 2 person messaging)
 * Establishing comment providing facilities (comments for person profile, team profile, event profile, unit profile, conflict profile, gear profiles)
 * Providing 10-level assessment system for events, teams, gear and persons
