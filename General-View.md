@@ -4,4 +4,4 @@
 
 <p>(This schema is not fully relevant to existing classes. New schema added.)</p>
 <h2>Schema 1.1</h2>
-![]([URL=http://radikal.ru/fp/bb62f4eeb035441381652164aa49f945][IMG]http://s013.radikal.ru/i325/1504/87/243f5c7676d0t.jpg[/IMG][/URL])
+![](http://s013.radikal.ru/i325/1504/87/243f5c7676d0.png)
