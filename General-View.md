@@ -6,4 +6,5 @@
 <h3 align="center">Schema 1.1</h2>
 <p/>
 ![](http://s013.radikal.ru/i325/1504/87/243f5c7676d0.png)
+<p/>
 <p align="center">This schema is up to date and fully relevant to existing classes.</p>
